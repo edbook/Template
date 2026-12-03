@@ -1,3 +1,8 @@
+# ARCHIVED
+
+This repository has been archived. See https://github.com/edbook/haskoli-islands for the up to date versions. 
+The folder /projects/tmp001g in there has a template for new notes. 
+
 # Instructions
 
 This is a template for a web-based textbook/lecture notes for the University of Iceland's mathematics department, using sphinx (see sphinx-doc.org).
